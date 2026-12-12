@@ -1,0 +1,125 @@
+{
+  "city": "Cairo",
+  "note": "Station order taken from the published line diagrams for Cairo Metro lines 1, 2 and 3. Travel times are documented estimates (see REPORT.md), not official timetables.",
+  "source": "https://en.wikipedia.org/wiki/Line_1_(Cairo_Metro), https://en.wikipedia.org/wiki/Line_2_(Cairo_Metro), https://en.wikipedia.org/wiki/Line_3_(Cairo_Metro) (accessed 2026-12-12)",
+  "hop_minutes": 2.0,
+  "transfer_minutes": 4.0,
+  "lines": {
+    "1": {
+      "name": "Line 1 (Helwan - New El Marg)",
+      "color": "blue",
+      "segments": [
+        [
+          "New El Marg",
+          "El-Marg",
+          "Ezbet El-Nakhl",
+          "Ain Shams",
+          "El-Matareyya",
+          "Helmeyet El-Zaitoun",
+          "Hadayeq El-Zaitoun",
+          "Saray El-Qobba",
+          "Hammamat El-Qobba",
+          "Kobri El-Qobba",
+          "Manshiet El-Sadr",
+          "El-Demerdash",
+          "Ghamra",
+          "Al-Shohadaa",
+          "Orabi",
+          "Nasser",
+          "Sadat",
+          "Saad Zaghloul",
+          "Al-Sayeda Zeinab",
+          "El-Malek El-Saleh",
+          "Mar Girgis",
+          "El-Zahraa",
+          "Dar El-Salam",
+          "Hadayek El-Maadi",
+          "Maadi",
+          "Sakanat El-Maadi",
+          "Tora El-Balad",
+          "Kozzika",
+          "Tura El-Esmant",
+          "Elmasraa",
+          "Hadayek Helwan",
+          "Wadi Hof",
+          "Helwan University",
+          "Ain Helwan",
+          "Helwan"
+        ]
+      ]
+    },
+    "2": {
+      "name": "Line 2 (Shubra Al Khaimah - El Monib)",
+      "color": "red",
+      "segments": [
+        [
+          "Shubra Al Khaimah",
+          "Koliet El-Zeraa",
+          "Mezallat",
+          "Khalafawy",
+          "St. Teresa",
+          "Rod El-Farag",
+          "Masarra",
+          "Al-Shohadaa",
+          "Attaba",
+          "Mohamed Naguib",
+          "Sadat",
+          "Opera",
+          "Dokki",
+          "El Bohoth",
+          "Cairo University",
+          "Faisal",
+          "Giza",
+          "Omm El-Masryeen",
+          "Sakiat Mekky",
+          "El Monib"
+        ]
+      ]
+    },
+    "3": {
+      "name": "Line 3 (Adly Mansour - Rod El Farag Corridor / Cairo University)",
+      "color": "green",
+      "segments": [
+        [
+          "Rod El Farag Corridor",
+          "Ring Road",
+          "El-Qawmia",
+          "El-Bohy",
+          "Imbaba",
+          "Sudan",
+          "Kit Kat",
+          "Safaa Hegazy",
+          "Maspero",
+          "Nasser",
+          "Attaba",
+          "Bab El Shaariya",
+          "El-Geish",
+          "Abdou Pasha",
+          "Abbassiya",
+          "Fair Zone",
+          "Stadium",
+          "Koleyet El-Banat",
+          "Al-Ahram",
+          "Haroun",
+          "Heliopolis",
+          "Alf Masken",
+          "El Shams Club",
+          "El Nozha",
+          "Hesham Barakat",
+          "Qubaa",
+          "Omar Ibn El Khattab",
+          "Haykestep",
+          "Adly Mansour"
+        ],
+        [
+          "Kit Kat",
+          "Tawfikia",
+          "Wadi El Nile",
+          "Gameat El Dowal",
+          "Boulak El Dakrour",
+          "Cairo University"
+        ]
+      ]
+    }
+  }
+}
